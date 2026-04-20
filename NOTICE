@@ -1,0 +1,24 @@
+Open Syllabi Foundation
+
+This repository is structured as a mixed-rights project.
+
+Primary licensing split:
+
+- code: Apache License 2.0
+- documentation: CC BY 4.0
+- canonical data exports: CC BY 4.0
+
+Additional restrictions and reservations:
+
+- third-party source materials are not automatically relicensed
+- trademarks, logos, project names used as marks, and certification marks are reserved
+
+See:
+
+- `LICENSE-CODE`
+- `LICENSE-DOCS`
+- `LICENSE-DATA`
+- `TRADEMARKS.md`
+- `THIRD_PARTY_SOURCES.md`
+- `docs/legal/licensing-policy.en.md`
+- `docs/legal/licensing-policy.ko.md`

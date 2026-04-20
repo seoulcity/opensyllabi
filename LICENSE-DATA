@@ -1,0 +1,29 @@
+Open Syllabi Foundation
+Data License
+
+Except where otherwise noted, original canonical datasets, structured exports, and repository-authored database content produced by this project are licensed under Creative Commons Attribution 4.0 International.
+
+License: CC BY 4.0
+Canonical URL: https://creativecommons.org/licenses/by/4.0/
+
+Copyright 2026 Open Syllabi Foundation
+
+This file is intended to cover:
+
+- canonical standard graph exports
+- ontology-aligned tables
+- public snapshots
+- CSV, JSON, JSON-LD, and Parquet exports authored by the project
+- normalized metadata authored by the project
+
+This file does not grant rights to:
+
+- third-party source documents ingested for research or reference
+- source materials whose original publishers retain separate copyright or database rights
+- names, logos, and certification marks
+
+Important exceptions:
+
+1. Third-party source records remain under their original terms unless explicitly relicensed by their rightsholders.
+2. Repository operators should keep provenance and license metadata attached to records whenever source-specific restrictions exist.
+3. If a future release intentionally dedicates a specific low-risk metadata subset to the public domain, that subset should be marked explicitly as `CC0` rather than assumed.

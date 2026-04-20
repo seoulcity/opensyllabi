@@ -1,0 +1,41 @@
+Open Syllabi Foundation
+Documentation License
+
+Except where otherwise noted, original documentation authored for this repository is licensed under Creative Commons Attribution 4.0 International.
+
+License: CC BY 4.0
+Canonical URL: https://creativecommons.org/licenses/by/4.0/
+
+Copyright 2026 Open Syllabi Foundation
+
+You are free to:
+
+- share
+- adapt
+- use commercially
+
+Under the following condition:
+
+- attribution
+
+Attribution should include, when reasonable:
+
+- the name `Open Syllabi Foundation`
+- the document title
+- a link or reference to the license
+- an indication of material changes
+
+Scope:
+
+- planning documents
+- ontology documents
+- standards specifications
+- governance and policy documents
+- repository-authored markdown files unless stated otherwise
+
+Not covered by this file:
+
+- code licensed under `LICENSE-CODE`
+- datasets licensed under `LICENSE-DATA`
+- third-party source documents or excerpts governed by their own terms
+- trademarks and logos governed by `TRADEMARKS.md`
